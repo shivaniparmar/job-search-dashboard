@@ -1,0 +1,11 @@
+id,company,title,location,url,score,found,status,sent,skills,next,note
+1,Stripe,Senior Software Engineer,Remote,https://stripe.com/jobs/1,92,2026-12-01,interview,2026-12-05,"Python,Go,Distributed Systems,PostgreSQL",/job-prep then /job-mock,Phone screen went well — panel on Dec 20
+2,Notion,Full Stack Engineer,San Francisco CA,https://notion.so/jobs/2,88,2026-12-02,sent,2026-12-08,"React,TypeScript,Node.js,PostgreSQL",Follow up 2026-12-15 if no reply,Tailored resume to their editor infra post
+3,Linear,Backend Engineer,Remote,https://linear.app/jobs/3,85,2026-12-03,ready,,,"React,TypeScript,GraphQL",Check application tab and confirm,Strong match on real-time sync experience
+4,Vercel,Developer Experience Engineer,Remote,https://vercel.com/jobs/4,90,2026-12-04,sent,2026-12-09,"Next.js,TypeScript,CI/CD,Node.js",Follow up 2026-12-16 if no reply,Mentioned OSS contributions in cover letter
+5,Figma,Software Engineer — Platform,San Francisco CA,https://figma.com/jobs/5,80,2026-12-05,found,,,"C++,TypeScript,WebAssembly,Rust",/job-check then /job-resume,High bar — strong on design tools angle
+6,PlanetScale,Database Engineer,Remote,https://planetscale.com/jobs/6,95,2026-12-06,offer,2026-12-10,"MySQL,Go,Kubernetes,Vitess",/job-pay before answering,They moved fast — verbal offer Dec 14
+7,Tailscale,Software Engineer,Remote,https://tailscale.com/jobs/7,87,2026-12-07,no,,,"Go,Networking,WireGuard,Linux",, Got a rejection on Dec 13
+8,Loom,Senior Frontend Engineer,Remote,https://loom.com/jobs/8,78,2026-12-08,found,,,"React,TypeScript,WebRTC,CSS",/job-check then /job-resume,Video infra background could be a fit
+9,Railway,Infrastructure Engineer,Remote,https://railway.app/jobs/9,91,2026-12-10,sent,2026-12-12,"Docker,Kubernetes,Rust,Go",Follow up 2026-12-19 if no reply,Great culture fit from async blog posts
+10,Supabase,Developer Advocate,Remote,https://supabase.com/jobs/10,83,2026-12-11,ready,,,"PostgreSQL,TypeScript,React,Technical Writing",Check application tab and confirm,Cover letter ready — waiting on user yes
