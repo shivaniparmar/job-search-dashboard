@@ -53,3 +53,5 @@ This copies `~/.claude/job-search/jobs.csv` → `data/jobs.csv` and regenerates 
 | note | Phone screen went well |
 
 Add skills as a comma-separated list when logging applications with `/job-track`.
+
+#commit 1 testing the rollback 
