@@ -150,8 +150,6 @@ const total = ROWS.length;
 statsEl.innerHTML = `<div class="stat"><div class="stat-num">${total}</div><div class="stat-label">Total</div></div>` +
   statDefs.map(d => `<div class="stat"><div class="stat-num" style="color:${d.color}">${counts[d.key]||0}</div><div class="stat-label">${d.label}</div></div>`).join('');
 
- // Rollback testing comment commit 2
- 
 // Skills cloud
 const cloudEl = document.getElementById('skills-cloud');
 cloudEl.innerHTML = topSkills.map(([sk,n]) =>
